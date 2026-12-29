@@ -1,0 +1,233 @@
+[
+ {
+  "id": "ai-infrastructure",
+  "title": "AI Infrastructure in 2026: What Actually Runs Under the Model",
+  "summary": "Behind every AI product is a stack of GPUs, schedulers, and cost controls — here's what running ML workloads in the cloud actually involves.",
+  "topic": "Cloud",
+  "minutes": 5
+ },
+ {
+  "id": "cc-series",
+  "title": "Cloudy Adventures",
+  "summary": "Discover the Magic of Cloud Computing!",
+  "topic": "Cloud",
+  "minutes": 2
+ },
+ {
+  "id": "elk-stack",
+  "title": "The ELK Stack: Elasticsearch, Logstash, and Kibana Explained",
+  "summary": "How three open-source tools combine into one pipeline that turns scattered logs into searchable, visualized data.",
+  "topic": "Cloud",
+  "minutes": 4
+ },
+ {
+  "id": "graylog",
+  "title": "Graylog: A Lighter-Weight Alternative to ELK",
+  "summary": "Graylog centralizes and searches logs like ELK does, but with a smaller operational footprint — here's when that trade-off makes sense.",
+  "topic": "Cloud",
+  "minutes": 4
+ },
+ {
+  "id": "kubernetes",
+  "title": "Kubernetes: Orchestrating Containers at Scale",
+  "summary": "Kubernetes turns a pile of containers into a self-healing, auto-scaling system — here's how pods, deployments, and services actually fit together.",
+  "topic": "Cloud",
+  "minutes": 4
+ },
+ {
+  "id": "ocr-pipelines",
+  "title": "Modern OCR Pipelines: From Tesseract to Layout-Aware Document AI",
+  "summary": "Why classic OCR struggles with real-world documents, and how deep-learning-based pipelines read text, tables, and forms in context.",
+  "topic": "Computer vision",
+  "minutes": 5
+ },
+ {
+  "id": "segment-anything-model",
+  "title": "Segment Anything Model (SAM): Segmentation Without Fixed Classes",
+  "summary": "How SAM lets you segment any object in an image using a point, a box, or a prompt — no retraining, no predefined class list.",
+  "topic": "Computer vision",
+  "minutes": 5
+ },
+ {
+  "id": "vision-language-models",
+  "title": "Vision-Language Models: Teaching AI to See and Talk",
+  "summary": "How models like GPT-4o, Gemini, and LLaVA fuse a vision encoder with a language model so they can describe, read, and reason about images.",
+  "topic": "Computer vision",
+  "minutes": 4
+ },
+ {
+  "id": "yolo-object-detection",
+  "title": "YOLO: Real-Time Object Detection Explained",
+  "summary": "How YOLO looks at an image once and tells you what's in it and where, fast enough to run on live video.",
+  "topic": "Computer vision",
+  "minutes": 5
+ },
+ {
+  "id": "large-language-models",
+  "title": "Large Language Models: From Tokens to Text",
+  "summary": "LLMs are, mechanically, a stack of transformer layers predicting one token at a time. Here's how that simple idea, scaled up, produces something that can hold a conversation.",
+  "topic": "Deep learning",
+  "minutes": 3
+ },
+ {
+  "id": "lora-fine-tuning",
+  "title": "LoRA: Fine-tuning Giant Models Without Retraining Them",
+  "summary": "Why updating billions of frozen weights is wasteful, and how a couple of small low-rank matrices can do the job instead.",
+  "topic": "Deep learning",
+  "minutes": 4
+ },
+ {
+  "id": "mixture-of-experts",
+  "title": "Mixture-of-Experts (MoE): Huge Models, Cheap Inference",
+  "summary": "How routing each input to only a few 'expert' sub-networks lets models grow to trillions of parameters without a proportional compute bill.",
+  "topic": "Deep learning",
+  "minutes": 4
+ },
+ {
+  "id": "neural-networks",
+  "title": "Neural Networks: How They Actually Work",
+  "summary": "Before transformers, MoE, or Mamba make sense, you need the fundamentals: what a neuron computes, how a network learns, and why 'deep' just means 'more layers.'",
+  "topic": "Deep learning",
+  "minutes": 3
+ },
+ {
+  "id": "retrieval-augmented-generation",
+  "title": "Retrieval-Augmented Generation: Giving a Model a Memory It Doesn't Have to Memorize",
+  "summary": "An LLM's knowledge is frozen at training time and crammed into its weights. RAG sidesteps both problems by letting the model look things up instead of memorizing them.",
+  "topic": "Deep learning",
+  "minutes": 3
+ },
+ {
+  "id": "state-space-models-mamba",
+  "title": "State Space Models and Mamba: Beyond Quadratic Attention",
+  "summary": "Why attention gets expensive as sequences grow, and how Mamba borrows ideas from control theory to process long sequences in linear time.",
+  "topic": "Deep learning",
+  "minutes": 5
+ },
+ {
+  "id": "tokenization",
+  "title": "Tokenization: How Neural Networks Read Text",
+  "summary": "Neural networks only understand numbers. Tokenization is the step that turns 'Hello world' into something a model can actually compute on — and the choices made here shape everything downstream.",
+  "topic": "Deep learning",
+  "minutes": 3
+ },
+ {
+  "id": "vision-transformers",
+  "title": "Vision Transformers (ViT): Attention Instead of Convolutions",
+  "summary": "How the transformer architecture that took over NLP learned to see images, one patch at a time.",
+  "topic": "Deep learning",
+  "minutes": 5
+ },
+ {
+  "id": "flutter-web-webassembly",
+  "title": "Flutter Web and WebAssembly: Faster Apps in the Browser",
+  "summary": "How Flutter runs inside a browser tab at all, and why compiling to WebAssembly instead of JavaScript makes it noticeably faster.",
+  "topic": "Flutter",
+  "minutes": 4
+ },
+ {
+  "id": "getx-state-management",
+  "title": "GetX: State Management, DI, and Routing in One Package",
+  "summary": "GetX bundles reactive state management, dependency injection, and BuildContext-free navigation into a single lightweight library.",
+  "topic": "Flutter",
+  "minutes": 3
+ },
+ {
+  "id": "impeller-rendering-engine",
+  "title": "Impeller: Flutter's Modern Rendering Engine Explained",
+  "summary": "Why Flutter rebuilt its rendering pipeline from scratch, and how Impeller kills the shader-compilation jank that plagued Skia.",
+  "topic": "Flutter",
+  "minutes": 4
+ },
+ {
+  "id": "riverpod-state-management",
+  "title": "Riverpod: Modern State Management for Flutter",
+  "summary": "A compile-safe, testable way to share and rebuild state in Flutter that fixes the pain points of setState and Provider.",
+  "topic": "Flutter",
+  "minutes": 4
+ },
+ {
+  "id": "agentic-ai",
+  "title": "Agentic AI: What Actually Makes a System an 'Agent'",
+  "summary": "Planning, tool use, memory, and autonomous multi-step execution are what separate an agentic AI system from a plain chatbot — here's how it actually works.",
+  "topic": "Machine learning",
+  "minutes": 6
+ },
+ {
+  "id": "automl",
+  "title": "AutoML: Automating the Machine Learning Pipeline",
+  "summary": "AutoML automates feature engineering, model selection, and hyperparameter tuning — but knowing when to trust it (and when not to) is the real skill.",
+  "topic": "Machine learning",
+  "minutes": 5
+ },
+ {
+  "id": "mlops-with-mlflow",
+  "title": "MLOps with MLflow: Tracking, Packaging, and Deploying Models Properly",
+  "summary": "MLOps turns messy notebook experiments into reproducible, deployable, monitored systems — and MLflow is one of the most popular open-source tools for doing it.",
+  "topic": "Machine learning",
+  "minutes": 4
+ },
+ {
+  "id": "vector-databases-and-rag",
+  "title": "Vector Databases & RAG: Giving LLMs a Memory They Can Trust",
+  "summary": "How embeddings, vector search, and Retrieval-Augmented Generation combine to ground LLM answers in real data and cut down hallucination.",
+  "topic": "Machine learning",
+  "minutes": 5
+ },
+ {
+  "id": "getting-started-with-react",
+  "title": "Getting Started with React",
+  "summary": "A beginner-friendly introduction to React: what it is, why it exists, and how to build your first component.",
+  "topic": "React",
+  "minutes": 1
+ },
+ {
+  "id": "nextjs-app-router",
+  "title": "Next.js App Router: File-Based Routing Meets Server Components",
+  "summary": "A practical guide to the Next.js App Router — the app/ directory, nested layouts, and how it's built on top of React Server Components.",
+  "topic": "React",
+  "minutes": 4
+ },
+ {
+  "id": "react-server-components",
+  "title": "React Server Components: Rendering React on the Server",
+  "summary": "Learn how React Server Components move rendering work off the client, shrink your JavaScript bundle, and change how you think about data fetching.",
+  "topic": "React",
+  "minutes": 4
+ },
+ {
+  "id": "tanstack-query",
+  "title": "TanStack Query: Server-State Management for React",
+  "summary": "Why fetching data with useState and useEffect gets messy fast, and how TanStack Query's useQuery hook handles caching, refetching, and loading state for you.",
+  "topic": "React",
+  "minutes": 4
+ },
+ {
+  "id": "zustand-state-management",
+  "title": "Zustand: Minimal Global State Management for React",
+  "summary": "How Zustand gives React apps simple global state without Redux's boilerplate, and when to choose it over Context or Redux.",
+  "topic": "React",
+  "minutes": 4
+ },
+ {
+  "id": "ai-coding-agents",
+  "title": "AI Coding Agents in Web Development: Beyond Autocomplete",
+  "summary": "How agentic coding tools differ from autocomplete, what a typical agent workflow looks like, and how to review AI-generated code responsibly.",
+  "topic": "Web",
+  "minutes": 4
+ },
+ {
+  "id": "edge-functions",
+  "title": "Edge Functions: Running Your Backend Logic Closer to the User",
+  "summary": "Learn what edge functions actually are, why running code near the user beats a single centralized server region, and how to write one.",
+  "topic": "Web",
+  "minutes": 4
+ },
+ {
+  "id": "webassembly-for-the-web",
+  "title": "WebAssembly (Wasm) for the Web: Running More Than Just JavaScript in the Browser",
+  "summary": "A practical introduction to WebAssembly — what it is, why it lets languages like C++, Rust, and Dart run near-natively in the browser, and where it's actually used.",
+  "topic": "Web",
+  "minutes": 4
+ }
+]
